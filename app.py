@@ -12,10 +12,10 @@ st.set_page_config(page_title="Health Chatbot", page_icon="🫀", layout="wide")
 col1, col2, col3 = st.columns([1, 4, 1])
 
 with col1:
-    st.image("innomatics_logo.png", width=200)
+    st.image("innomatics_logo (1).webp", width=200)
 
 with col3:
-    st.image("vishnu_logo.png", width=200)
+    st.image("vishnu_logo.jpg", width=200)
     
     
 st.title("🫀Health Chatbot")
